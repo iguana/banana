@@ -1,0 +1,29 @@
+{
+  "name": "nbcli",
+  "version": "1.0.0",
+  "description": "A command-line interface for generating AI images using the Nano Banana image generation service",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "nanobanana": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "image-generation",
+    "nano-banana",
+    "gemini",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@imgly/background-removal-node": "^1.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
